@@ -2,7 +2,7 @@
 
 An interactive 2D computer graphics scene developed using **C++ and OpenGL/GLUT** for a Computer Graphics course project.
 
-The project presents a coastal landscape containing the sky, sun, clouds, sea, animated water waves, boats, houses, trees, hills, and a windmill.
+The project presents a (Village Scenery) coastal landscape containing the sky, sun, clouds, sea, animated water waves, boats, houses, trees, hills, and a windmill.
 
 The scene also includes interactive controls and multiple animations to create a dynamic environment.
 
@@ -305,14 +305,19 @@ Open the `.cbp` project file in Code::Blocks.
 
 **Important:** Open the `.cbp` file rather than opening `main.cpp` directly, because the project file contains the required build and linker configuration.
 
+You can do it in this steps: 
+* Open CodeBlocks.
+* Drag the .cbp file inside CodeBlocks (open it).
+* It should open the project there with all linkers configured.
+
 ---
 
 ## 3️⃣ Build and Run
 
-In Code::Blocks:
+After the .cbp is set in Code::Blocks:
 
 ```text
-Build → Build and Run
+Click Build → Build and Run
 ```
 
 or press:
@@ -357,7 +362,7 @@ The OpenGL window should open and display the animated scene.
 ---
 
 # 🎥 Project Preview
-
+will be added soon
 <!-- Add screenshots or a project demonstration video here -->
 
 ---
