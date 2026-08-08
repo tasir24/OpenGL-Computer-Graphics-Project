@@ -362,7 +362,12 @@ The OpenGL window should open and display the animated scene.
 ---
 
 # 🎥 Project Preview
-will be added soon
-<!-- Add screenshots or a project demonstration video here -->
+  ```Day and Night animation```
+<p align="center">
+  <img width="800" height="432" alt="0808-1-ezgif com-optimize" src="https://github.com/user-attachments/assets/1d1c9a5b-8fbd-4720-8447-f808e0fb31c5" />
+</p>
 
----
+  ```Boat control with keys```
+<p align="center">
+  <img width="800" height="432" alt="0808-2-ezgif com-optimize" src="https://github.com/user-attachments/assets/e5491327-2ab8-4864-8551-a48724355eb3" />
+</p>
